@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#090D16"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="40" y1="24" x2="472" y2="488" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#64748B" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.25"/>
+    </linearGradient>
+    <linearGradient id="signal" x1="104" y1="108" x2="224" y2="218" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="108" y1="304" x2="156" y2="338" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bg)"/>
+  <rect x="28" y="28" width="456" height="456" rx="108" stroke="url(#rim)" stroke-width="8"/>
+
+  <!-- Incoming router / network signal arcs -->
+  <path d="M128 110 A 88 88 0 0 1 216 198" stroke="#38BDF8" stroke-width="22" stroke-linecap="round" opacity="0.45"/>
+  <path d="M128 146 A 52 52 0 0 1 180 198" stroke="#22D3EE" stroke-width="22" stroke-linecap="round" opacity="0.88"/>
+  <circle cx="128" cy="198" r="20" fill="url(#signal)"/>
+
+  <!-- Top header bars -->
+  <rect x="252" y="122" width="152" height="32" rx="16" fill="#38BDF8" opacity="0.92"/>
+  <rect x="252" y="170" width="104" height="28" rx="14" fill="#64748B" opacity="0.55"/>
+
+  <!-- Divider -->
+  <rect x="108" y="226" width="296" height="6" rx="3" fill="#334155" opacity="0.8"/>
+
+  <!-- Structured journal log entries -->
+  <rect x="108" y="254" width="46" height="32" rx="16" fill="#22D3EE"/>
+  <rect x="172" y="254" width="232" height="32" rx="16" fill="#F1F5F9"/>
+
+  <rect x="108" y="308" width="46" height="32" rx="16" fill="url(#amber)"/>
+  <rect x="172" y="308" width="184" height="32" rx="16" fill="#CBD5E1" opacity="0.9"/>
+
+  <rect x="108" y="362" width="46" height="32" rx="16" fill="#34D399"/>
+  <rect x="172" y="362" width="212" height="32" rx="16" fill="#94A3B8" opacity="0.78"/>
+</svg>
