@@ -1,5 +1,6 @@
 {
-  "version": 9,
+  "version": 13,
+  "apps_pinned": true,
   "name": "syslog",
   "nixpkgs": "nixos-unstable",
   "icon": "icons/syslog.svg",
