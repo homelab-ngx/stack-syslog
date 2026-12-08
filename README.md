@@ -84,6 +84,12 @@ These are the limits:
 <!-- manifest:start -->
 <!-- Made from homelab-stack.json. Change the manifest, not these lines. -->
 
+Syslog receiver that stores network device logs in the stack journal.
+
+## Services
+
+- [Syslog Receiver](https://github.com/homelab-ngx/stack-syslog) (`syslog.service`): Receives syslog messages over UDP and TCP and writes them to the journal.
+
 ## Grants
 
 You approve each of these before the stack starts.
@@ -103,7 +109,7 @@ An update is kept when all of this holds, and rolled back when it does not.
 
 - `syslog.service` is active.
 
-Manifest version 1.0, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
+Manifest version 1.1, built with nixpkgs `nixos-unstable`. Runs on [homelab-ngx](https://github.com/homelab-ngx/homelab-ngx).
 
 <!-- manifest:end -->
 
