@@ -1,11 +1,20 @@
 {
   "$schema": "https://homelab-ngx.com/schema/stack-1.json",
-  "version": "1.0",
+  "version": "1.1",
   "name": "syslog",
+  "description": "Syslog receiver that stores network device logs in the stack journal.",
   "nixpkgs": "nixos-unstable",
   "icon": "icons/syslog.svg",
   "apps_pinned": true,
-  "services": [{ "unit": "syslog.service", "icon": "icons/syslog.svg" }],
+  "services": [
+    {
+      "unit": "syslog.service",
+      "label": "Syslog Receiver",
+      "description": "Receives syslog messages over UDP and TCP and writes them to the journal.",
+      "upstream": "https://github.com/homelab-ngx/stack-syslog",
+      "icon": "icons/syslog.svg"
+    }
+  ],
   "grants": {
     "ports": [
       { "port": 514, "stack_port": 1514, "from": ["$SYSLOG_CLIENTS"] },
