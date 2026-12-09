@@ -36,7 +36,10 @@
         { pkgs, ... }:
         {
           imports = [ ./stack.nix ];
-          _module.args.syslog-relay = pkgs.callPackage ./package.nix { inherit rev; };
+          nixpkgs.overlays = [
+            (final: _: { homelab-syslog = final.callPackage ./package.nix { inherit rev; }; })
+          ];
+          _module.args.syslog-relay = pkgs.homelab-syslog;
         };
 
       packages.x86_64-linux = rec {
